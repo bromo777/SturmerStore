@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="SturmerStore.Domain/SturmerStore.Domain.csproj" />
+  </Folder>
+  <Folder Name="/TestesDomain/">
+    <Project Path="SturmerStore.TesteConsole/SturmerStore.TesteConsole.csproj" Id="b4a28ab2-b717-4d29-8053-c13661e895aa" />
+  </Folder>
+</Solution>
